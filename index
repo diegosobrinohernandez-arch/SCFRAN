@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Servicios Cinegéticos Fran — Calendario Monterías 2026/2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400;1,600&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --blanco:   #ffffff;
+  --hueso:    #f8f4ee;
+  --arena:    #ede5d8;
+  --gris-claro: #d6cfc4;
+  --gris-med: #8a8178;
+  --gris-osc: #3a3530;
+  --negro:    #1c1a17;
+  --rojo:     #c0271b;
+  --rojo-osc: #961f15;
+  --rojo-clr: rgba(192,39,27,.08);
+  --ocre:     #b07d2e;
+  --ocre-clr: rgba(176,125,46,.12);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--hueso);
+  color: var(--negro);
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 300;
+  overflow-x: hidden;
+}
+
+/* ═══════════════════════════
+   NAV
+═══════════════════════════ */
+nav {
+  position: fixed; top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 1rem 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all .35s;
+}
+
+nav.scrolled {
+  background: rgba(248,244,238,.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--arena);
+  box-shadow: 0 2px 20px rgba(0,0,0,.06);
+  padding: .7rem 3rem;
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  text-decoration: none;
+}
+
+.nav-escudo {
+  width: 38px; height: 38px;
+  border: 2px solid var(--rojo);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: .85rem;
+  color: var(--rojo);
+  background: rgba(192,39,27,.06);
+  flex-shrink: 0;
+}
+
+.nav-brand-text {
+  line-height: 1.15;
+}
+
+.nav-brand-text strong {
+  display: block;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 600;
+  font-size: .95rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--negro);
+}
+
+.nav-brand-text small {
+  font-size: .65rem;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: var(--gris-med);
+}
+
+.nav-links {
+  display: flex; gap: 2.5rem; list-style: none;
+}
+
+.nav-links a {
+  font-family: 'Oswald', sans-serif;
+  font-size: .8rem;
+  font-weight: 400;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--gris-osc);
+  text-decoration: none;
+  transition: color .2s;
+}
+.nav-links a:hover { color: var(--rojo); }
+
+.nav-tel {
+  font-family: 'Oswald', sans-serif;
+  font-size: .8rem;
+  font-weight: 600;
+  letter-spacing: .1em;
+  color: var(--rojo);
+  text-decoration: none;
+  border: 1.5px solid var(--rojo);
+  padding: .45rem 1.2rem;
+  transition: all .2s;
+}
+.nav-tel:hover {
+  background: var(--rojo);
+  color: var(--blanco);
+}
+
+/* ═══════════════════════════
+   HERO
+═══════════════════════════ */
+.hero {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 7rem 2rem 5rem;
+  overflow: hidden;
+}
+
+/* Fondo con patrón de hexágonos tenues */
+.hero-bg {
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(160deg, #f0e8d8 0%, #f8f4ee 45%, #ede0cc 100%);
+  z-index: 0;
+}
+
+.hero-bg::before {
+  content: '';
+  position: absolute; inset: 0;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(192,39,27,.07) 0%, transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(176,125,46,.08) 0%, transparent 50%);
+  z-index: 1;
+}
+
+/* SVG pattern de tramado */
+.hero-bg::after {
+  content: '';
+  position: absolute; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23b07d2e' fill-opacity='0.04'%3E%3Cpath d='M0 38.59l2.83-2.83 1.41 1.41L1.41 40H0v-1.41zM0 1.4l2.83 2.83 1.41-1.41L1.41 0H0v1.41zM38.59 40l-2.83-2.83 1.41-1.41L40 38.59V40h-1.41zM40 1.41l-2.83 2.83-1.41-1.41L38.59 0H40v1.41zM20 18.6l2.83-2.83 1.41 1.41L21.41 20l2.83 2.83-1.41 1.41L20 21.41l-2.83 2.83-1.41-1.41L18.59 20l-2.83-2.83 1.41-1.41L20 18.59z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  z-index: 2;
+  opacity: .6;
+}
+
+.hero-content {
+  position: relative; z-index: 3;
+  max-width: 820px;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: .7rem;
+  font-family: 'Oswald', sans-serif;
+  font-size: .7rem;
+  font-weight: 500;
+  letter-spacing: .35em;
+  text-transform: uppercase;
+  color: var(--rojo);
+  margin-bottom: 2rem;
+  opacity: 0;
+  animation: fadeUp .7s .3s forwards;
+}
+
+.hero-tag::before,
+.hero-tag::after {
+  content: '';
+  display: block;
+  width: 30px; height: 1px;
+  background: var(--rojo);
+  opacity: .5;
+}
+
+.hero-logo-circle {
+  width: 90px; height: 90px;
+  border: 2px solid var(--rojo);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 1.8rem;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--rojo);
+  background: rgba(192,39,27,.05);
+  position: relative;
+  opacity: 0;
+  animation: fadeUp .7s .45s forwards;
+}
+
+.hero-logo-circle::before {
+  content: '';
+  position: absolute; inset: 5px;
+  border: 1px solid rgba(192,39,27,.2);
+  border-radius: 50%;
+}
+
+.hero-pretitle {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 300;
+  font-size: clamp(1rem, 2.5vw, 1.3rem);
+  letter-spacing: .5em;
+  text-transform: uppercase;
+  color: var(--gris-med);
+  margin-bottom: .8rem;
+  opacity: 0;
+  animation: fadeUp .7s .6s forwards;
+}
+
+.hero-title {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: clamp(2.8rem, 8vw, 6.5rem);
+  line-height: .95;
+  letter-spacing: -.01em;
+  text-transform: uppercase;
+  color: var(--negro);
+  margin-bottom: .6rem;
+  opacity: 0;
+  animation: fadeUp .8s .7s forwards;
+}
+
+.hero-title span {
+  color: var(--rojo);
+  display: block;
+}
+
+.hero-year {
+  font-family: 'Lora', serif;
+  font-style: italic;
+  font-size: clamp(1.2rem, 3vw, 2rem);
+  color: var(--ocre);
+  margin-bottom: 2rem;
+  opacity: 0;
+  animation: fadeUp .7s .85s forwards;
+}
+
+.hero-divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+  opacity: 0;
+  animation: fadeIn .8s 1s forwards;
+}
+
+.hero-divider::before,
+.hero-divider::after {
+  content: '';
+  flex: 1;
+  max-width: 80px;
+  height: 1px;
+  background: var(--gris-claro);
+}
+
+.divider-icon {
+  font-size: .9rem;
+  color: var(--rojo);
+}
+
+.hero-intro {
+  font-size: clamp(.9rem, 2vw, 1.05rem);
+  line-height: 1.85;
+  color: var(--gris-osc);
+  max-width: 680px;
+  margin: 0 auto 2.5rem;
+  opacity: 0;
+  animation: fadeUp .7s 1.1s forwards;
+}
+
+.hero-cta {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  opacity: 0;
+  animation: fadeUp .7s 1.25s forwards;
+}
+
+.btn-rojo {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 600;
+  font-size: .85rem;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: .9rem 2.4rem;
+  background: var(--rojo);
+  color: var(--blanco);
+  border: 2px solid var(--rojo);
+  transition: all .25s;
+}
+.btn-rojo:hover {
+  background: var(--rojo-osc);
+  border-color: var(--rojo-osc);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(192,39,27,.3);
+}
+
+.btn-borde {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 500;
+  font-size: .85rem;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: .9rem 2.4rem;
+  background: transparent;
+  color: var(--negro);
+  border: 2px solid var(--gris-claro);
+  transition: all .25s;
+}
+.btn-borde:hover {
+  border-color: var(--negro);
+  transform: translateY(-2px);
+}
+
+/* scroll hint */
+.scroll-hint {
+  position: absolute;
+  bottom: 2rem; left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  display: flex; flex-direction: column; align-items: center; gap: .4rem;
+  opacity: 0;
+  animation: fadeIn 1s 2s forwards;
+}
+.scroll-hint span {
+  font-family: 'Oswald', sans-serif;
+  font-size: .6rem;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  color: var(--gris-med);
+}
+.scroll-line {
+  width: 1px; height: 36px;
+  background: linear-gradient(180deg, var(--rojo), transparent);
+  animation: scrollPulse 2s infinite;
+}
+
+/* ═══════════════════════════
+   AVISO RESERVA
+═══════════════════════════ */
+.aviso-band {
+  background: var(--rojo);
+  padding: .9rem 2rem;
+  text-align: center;
+}
+
+.aviso-band p {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 500;
+  font-size: .85rem;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: var(--blanco);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .8rem;
+  flex-wrap: wrap;
+}
+
+.aviso-band strong {
+  font-weight: 700;
+  border-bottom: 1px solid rgba(255,255,255,.4);
+}
+
+/* ═══════════════════════════
+   SECCIONES
+═══════════════════════════ */
+.section {
+  padding: 5.5rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sec-label {
+  font-family: 'Oswald', sans-serif;
+  font-size: .68rem;
+  font-weight: 500;
+  letter-spacing: .4em;
+  text-transform: uppercase;
+  color: var(--rojo);
+  margin-bottom: .8rem;
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+}
+.sec-label::after {
+  content: '';
+  flex: 1;
+  max-width: 50px;
+  height: 1px;
+  background: var(--rojo);
+  opacity: .4;
+}
+
+.sec-title {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+  line-height: 1.05;
+  text-transform: uppercase;
+  letter-spacing: .02em;
+  color: var(--negro);
+  margin-bottom: .6rem;
+}
+
+.sec-title em {
+  font-style: italic;
+  font-family: 'Lora', serif;
+  font-weight: 400;
+  font-size: .75em;
+  text-transform: none;
+  color: var(--ocre);
+  display: block;
+  letter-spacing: .05em;
+}
+
+.sec-desc {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--gris-osc);
+  max-width: 600px;
+  margin-bottom: 3rem;
+  opacity: .8;
+}
+
+/* ═══════════════════════════
+   TABLA
+═══════════════════════════ */
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--arena);
+  box-shadow: 0 4px 30px rgba(0,0,0,.06);
+  background: var(--blanco);
+}
+
+.cal-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: .9rem;
+}
+
+.cal-table thead {
+  background: var(--negro);
+}
+
+.cal-table th {
+  padding: 1rem 1.3rem;
+  text-align: left;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 500;
+  font-size: .7rem;
+  letter-spacing: .25em;
+  text-transform: uppercase;
+  color: var(--hueso);
+  white-space: nowrap;
+}
+
+.cal-table td {
+  padding: .95rem 1.3rem;
+  border-bottom: 1px solid var(--arena);
+  color: var(--gris-osc);
+  vertical-align: middle;
+}
+
+.cal-table tr:last-child td { border-bottom: none; }
+
+.cal-table tbody tr {
+  transition: background .15s;
+}
+.cal-table tbody tr:hover { background: var(--rojo-clr); }
+
+.cal-table tbody tr.destacada {
+  background: linear-gradient(90deg, rgba(192,39,27,.04), transparent);
+}
+
+.finca-name {
+  font-weight: 600;
+  color: var(--negro);
+  font-size: .95rem;
+}
+
+.poblacion {
+  font-size: .82rem;
+  color: var(--gris-med);
+}
+
+.num-cell {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 500;
+  font-size: 1.05rem;
+  color: var(--negro);
+  text-align: center;
+}
+
+.resultado {
+  font-size: .8rem;
+  line-height: 1.5;
+  color: var(--gris-med);
+  max-width: 180px;
+}
+
+.resultado.finca-nueva {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 600;
+  font-size: .8rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--rojo);
+}
+
+.resultado.cortesia {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 500;
+  font-size: .75rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--ocre);
+}
+
+.resultado.danos {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 500;
+  font-size: .75rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--gris-osc);
+}
+
+.accion-check {
+  text-align: center;
+  font-size: 1.1rem;
+  color: var(--rojo);
+}
+
+.species-icons {
+  display: flex;
+  gap: .4rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.sp-tag {
+  font-family: 'Oswald', sans-serif;
+  font-size: .65rem;
+  font-weight: 500;
+  letter-spacing: .08em;
+  padding: .2rem .55rem;
+  border-radius: 2px;
+  text-transform: uppercase;
+}
+.sp-tag.venado  { background: rgba(139,26,26,.1); color: #8b1a1a; }
+.sp-tag.jabali  { background: rgba(58,53,48,.1);  color: var(--gris-osc); }
+.sp-tag.hembra  { background: rgba(176,125,46,.1); color: var(--ocre); }
+
+.date-col {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 500;
+  font-size: .95rem;
+  color: var(--negro);
+  white-space: nowrap;
+}
+
+/* nota pie tabla */
+.table-note {
+  margin-top: .8rem;
+  font-size: .8rem;
+  color: var(--gris-med);
+  font-style: italic;
+  display: flex;
+  align-items: flex-start;
+  gap: .5rem;
+}
+.table-note::before { content: '※'; color: var(--rojo); }
+
+/* ═══════════════════════════
+   AVISO LEGAL FECHAS
+═══════════════════════════ */
+.legal-notice {
+  background: var(--arena);
+  border-left: 3px solid var(--rojo);
+  padding: 1.2rem 1.8rem;
+  margin-top: 2rem;
+}
+.legal-notice p {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 500;
+  font-size: .78rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--gris-osc);
+  line-height: 1.7;
+}
+.legal-notice strong { color: var(--rojo); }
+
+/* ═══════════════════════════
+   SECCIÓN NOSOTROS
+═══════════════════════════ */
+.nosotros-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: start;
+  padding: 5.5rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.nosotros-copy {
+  padding-right: 2rem;
+}
+
+.nosotros-copy .big-quote {
+  font-family: 'Lora', serif;
+  font-style: italic;
+  font-size: clamp(1.3rem, 2.5vw, 1.7rem);
+  line-height: 1.5;
+  color: var(--negro);
+  border-left: 3px solid var(--rojo);
+  padding-left: 1.5rem;
+  margin: 2rem 0;
+}
+
+.nosotros-copy p {
+  font-size: 1rem;
+  line-height: 1.9;
+  color: var(--gris-osc);
+  margin-bottom: 1.2rem;
+  opacity: .85;
+}
+
+.nosotros-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.stat-box {
+  padding: 2rem 1.5rem;
+  background: var(--blanco);
+  border: 1px solid var(--arena);
+  text-align: center;
+  transition: all .3s;
+}
+.stat-box:hover {
+  border-color: var(--rojo);
+  box-shadow: 0 8px 30px rgba(192,39,27,.1);
+}
+
+.stat-num {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: 2.8rem;
+  color: var(--rojo);
+  line-height: 1;
+  margin-bottom: .4rem;
+}
+
+.stat-label {
+  font-family: 'Oswald', sans-serif;
+  font-size: .7rem;
+  font-weight: 500;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--gris-med);
+}
+
+/* ═══════════════════════════
+   CONTACTO
+═══════════════════════════ */
+.contacto-section {
+  background: var(--negro);
+  padding: 5.5rem 2rem;
+}
+
+.contacto-inner {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contacto-inner .sec-label {
+  justify-content: center;
+  color: rgba(248,244,238,.4);
+}
+.contacto-inner .sec-label::after { background: rgba(248,244,238,.2); }
+
+.contacto-inner .sec-title {
+  color: var(--hueso);
+  margin-bottom: 1rem;
+}
+
+.contacto-inner .sec-title em { color: rgba(176,125,46,.9); }
+
+.contacto-desc {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: rgba(248,244,238,.55);
+  max-width: 520px;
+  margin: 0 auto 3.5rem;
+}
+
+.contact-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+  margin-bottom: 3rem;
+}
+
+.cc {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem 1.5rem;
+  border: 1px solid rgba(248,244,238,.1);
+  background: rgba(248,244,238,.04);
+  text-decoration: none;
+  transition: all .3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.cc::before {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 2px;
+  opacity: 0;
+  transition: opacity .3s;
+}
+
+.cc:hover {
+  border-color: rgba(248,244,238,.25);
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0,0,0,.3);
+}
+.cc:hover::before { opacity: 1; }
+
+.cc.wa::before  { background: #25D366; }
+.cc.mail::before { background: var(--ocre); }
+.cc.tel::before  { background: var(--rojo); }
+
+.cc.wa:hover   { background: rgba(37,211,102,.06); }
+.cc.mail:hover { background: rgba(176,125,46,.08); }
+.cc.tel:hover  { background: rgba(192,39,27,.08); }
+
+.cc-ico {
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.4rem;
+}
+
+.cc.wa   .cc-ico { background: rgba(37,211,102,.12); }
+.cc.mail .cc-ico { background: rgba(176,125,46,.12); }
+.cc.tel  .cc-ico { background: rgba(192,39,27,.12); }
+
+.cc-name {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 600;
+  font-size: .95rem;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: var(--hueso);
+}
+
+.cc-val {
+  font-size: .85rem;
+  color: rgba(248,244,238,.45);
+  font-family: 'Source Sans 3', sans-serif;
+}
+
+.contacto-firma {
+  border-top: 1px solid rgba(248,244,238,.1);
+  padding-top: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  align-items: center;
+}
+
+.contacto-firma strong {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 600;
+  font-size: 1.3rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--hueso);
+}
+
+.contacto-firma span {
+  font-family: 'Lora', serif;
+  font-style: italic;
+  font-size: 1rem;
+  color: rgba(176,125,46,.8);
+}
+
+/* ═══════════════════════════
+   FOOTER
+═══════════════════════════ */
+footer {
+  background: var(--negro);
+  border-top: 1px solid rgba(248,244,238,.07);
+  padding: 1.8rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 100%;
+  flex-wrap: wrap;
+  gap: .8rem;
+}
+
+.footer-left {
+  font-family: 'Oswald', sans-serif;
+  font-size: .7rem;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: rgba(248,244,238,.3);
+}
+
+.footer-deseos {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: .8rem;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: var(--rojo);
+}
+
+/* separador entre secciones */
+.band-sep {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--rojo), var(--ocre), var(--rojo), transparent);
+  opacity: .3;
+}
+
+/* ═══════════════════════════
+   REVEAL + ANIMACIONES
+═══════════════════════════ */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(22px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes scrollPulse {
+  0%,100% { opacity: .5; }
+  50%     { opacity: .1; }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+.reveal.in { opacity: 1; transform: none; }
+
+/* ═══════════════════════════
+   RESPONSIVE
+═══════════════════════════ */
+@media (max-width: 900px) {
+  .nosotros-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .nosotros-copy { padding-right: 0; }
+  .contact-cards { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  nav { padding: .8rem 1.5rem; }
+  nav.scrolled { padding: .6rem 1.5rem; }
+  .nav-links, .nav-tel { display: none; }
+  footer { justify-content: center; text-align: center; }
+  .section { padding: 4rem 1.5rem; }
+  .nosotros-stats { grid-template-columns: 1fr 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#" class="nav-brand">
+    <div class="nav-escudo">SC</div>
+    <div class="nav-brand-text">
+      <strong>Servicios Cinegéticos Fran</strong>
+      <small>Organización de monterías</small>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#calendario">Calendario</a></li>
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+  <a href="tel:+34659650008" class="nav-tel">659 650 008</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="hero-tag">Temporada oficial</div>
+    <p class="hero-pretitle">Servicios Cinegéticos Fran</p>
+    <h1 class="hero-title">
+      Calendario
+      <span>Monterías</span>
+    </h1>
+    <p class="hero-year">2026 / 2027</p>
+    <div class="hero-divider">
+      <div class="divider-icon">✦</div>
+    </div>
+    <p class="hero-intro">
+      Presentamos nuestro nuevo calendario de monterías, elaborado con mucho esfuerzo 
+      y con excelentes expectativas de resultados. Esta temporada organizaremos las monterías 
+      con un menor número de puestos para garantizar la seguridad de los cazadores y seleccionar 
+      las zonas más seguras y atractivas de cada área de caza.
+    </p>
+    <div class="hero-cta">
+      <a href="#calendario" class="btn-rojo">Ver calendario completo</a>
+      <a href="#contacto" class="btn-borde">Reservar acción</a>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span>Ver</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- BANDA AVISO -->
+<div class="aviso-band">
+  <p>⚑&nbsp; Para reservar la acción debe estar abonada <strong>antes del 30 de julio</strong> &nbsp;⚑</p>
+</div>
+
+<!-- CALENDARIO -->
+<section class="section" id="calendario">
+  <p class="sec-label reveal">Temporada 2026/2027</p>
+  <h2 class="sec-title reveal">Programa de <em>Monterías</em></h2>
+  <p class="sec-desc reveal">
+    Siete monterías seleccionadas en Jerez de los Caballeros y Chiclana de la Frontera. 
+    Venado, jabalí y hembra en cotos con resultados contrastados.
+  </p>
+
+  <div class="table-wrap reveal">
+    <table class="cal-table">
+      <thead>
+        <tr>
+          <th>Fecha</th>
+          <th>Finca</th>
+          <th>Población</th>
+          <th>Puestos</th>
+          <th>Rehalas</th>
+          <th>Resultados 25/26</th>
+          <th>Acción</th>
+          <th>Especies</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="destacada">
+          <td class="date-col">10/10</td>
+          <td>
+            <div class="finca-name">El Pico</div>
+          </td>
+          <td><span class="poblacion">Jerez de los Caballeros</span></td>
+          <td class="num-cell">45</td>
+          <td class="num-cell">12</td>
+          <td><span class="resultado finca-nueva">✦ Finca nueva</span></td>
+          <td class="accion-check">✔</td>
+          <td>
+            <div class="species-icons">
+              <span class="sp-tag jabali">Jabalí</span>
+              <span class="sp-tag venado">Venado</span>
+              <span class="sp-tag hembra">Hembra</span>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class="date-col">24/10</td>
+          <td><div class="finca-name">Los Hoyos</div></td>
+          <td><span class="poblacion">Jerez de los Caballeros</span></td>
+          <td class="num-cell">50</td>
+          <td class="num-cell">14</td>
+          <td>
+            <div class="resultado">
+              16 venados (2 bronces, 1 plata)<br>
+              45 jabalís (5 bocas)<br>
+              12 hembras
+            </div>
+          </td>
+          <td class="accion-check">✔</td>
+          <td>
+            <div class="species-icons">
+              <span class="sp-tag jabali">Jabalí</span>
+              <span class="sp-tag venado">Venado</span>
+              <span class="sp-tag hembra">Hembra</span>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class="date-col">25/10</td>
+          <td><div class="finca-name">La Fuente</div></td>
+          <td><span class="poblacion">Jerez de los Caballeros</span></td>
+          <td class="num-cell">45</td>
+          <td class="num-cell">8</td>
+          <td>
+            <div class="resultado">
+              6 hembras<br>
+              36 jabalís (1 boca)
+            </div>
+          </td>
+          <td class="accion-check">✔</td>
+          <td>
+            <div class="species-icons">
+              <span class="sp-tag jabali">Jabalí</span>
+              <span class="sp-tag hembra">Hembra</span>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class="date-col">05/12</td>
+          <td><div class="finca-name">El Corchito</div></td>
+          <td><span class="poblacion">Jerez de los Caballeros</span></td>
+          <td class="num-cell">45</td>
+          <td class="num-cell">18</td>
+          <td><div class="resultado">39 jabalís (2 bocas)</div></td>
+          <td class="accion-check">✔</td>
+          <td>
+            <div class="species-icons">
+              <span class="sp-tag jabali">Jabalí</span>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class="date-col">19/12</td>
+          <td><div class="finca-name">La Granja Sierra</div></td>
+          <td><span class="poblacion">Jerez de los Caballeros</span></td>
+          <td class="num-cell">38</td>
+          <td class="num-cell">18</td>
+          <td><div class="resultado">38 jabalís</div></td>
+          <td class="accion-check">✔</td>
+          <td>
+            <div class="species-icons">
+              <span class="sp-tag jabali">Jabalí</span>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class="date-col">14/02</td>
+          <td><div class="finca-name">La Nave</div></td>
+          <td><span class="poblacion">Jerez de los Caballeros</span></td>
+          <td class="num-cell">27</td>
+          <td class="num-cell">5</td>
+          <td><span class="resultado cortesia">Finca de cortesía para accionistas</span></td>
+          <td class="accion-check">✔</td>
+          <td>
+            <div class="species-icons">
+              <span class="sp-tag jabali">Jabalí</span>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class="date-col">31/10/26</td>
+          <td><div class="finca-name">Las Lanchas</div></td>
+          <td><span class="poblacion">Chiclana de la Frontera</span></td>
+          <td class="num-cell">60</td>
+          <td class="num-cell">20</td>
+          <td><span class="resultado danos">Montería por daños — nunca se ha cazado</span></td>
+          <td class="accion-check" style="color:var(--gris-claro)">—</td>
+          <td>
+            <div class="species-icons">
+              <span class="sp-tag jabali">Jabalí</span>
+            </div>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="table-note reveal">Programa sujeto a cambios por decisión de la organización en beneficio de las propias monterías.</p>
+
+  <div class="legal-notice reveal">
+    <p>
+      <strong>Aviso legal:</strong> La organización se reserva el derecho a modificar las fechas de las monterías por el propio beneficio de las mismas.
+      Las fincas adicionales que todavía no están confirmadas serán comunicadas con la debida antelación.
+    </p>
+  </div>
+</section>
+
+<div class="band-sep"></div>
+
+<!-- NOSOTROS -->
+<div class="nosotros-grid" id="nosotros">
+  <div class="nosotros-copy reveal">
+    <p class="sec-label">Quiénes somos</p>
+    <h2 class="sec-title">Servicios<br>Cinegéticos <em>Fran</em></h2>
+    <blockquote class="big-quote">
+      "Tras una campaña cinegética exigente y diferente en muchos aspectos, 
+       nos complace presentar nuestro nuevo calendario."
+    </blockquote>
+    <p>
+      Desde todo el equipo de Servicios Cinegéticos Fran queremos expresar nuestro 
+      agradecimiento a todas las personas que confiaron en nosotros durante la pasada temporada.
+    </p>
+    <p>
+      Hemos incorporado nuevas monterías al calendario y, por supuesto, volveremos a celebrar 
+      aquellas que tuvieron una gran acogida la temporada anterior. Seguimos trabajando en la 
+      posible incorporación de fincas exclusivas pendientes de confirmación.
+    </p>
+    <p>
+      Esta temporada organizaremos las monterías con un menor número de puestos para garantizar 
+      la seguridad de los cazadores y seleccionar las zonas más seguras y atractivas de cada área de caza.
+    </p>
+  </div>
+
+  <div class="nosotros-stats reveal" style="transition-delay:.15s">
+    <div class="stat-box">
+      <div class="stat-num">7</div>
+      <div class="stat-label">Monterías programadas</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num">2</div>
+      <div class="stat-label">Provincias</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num">60</div>
+      <div class="stat-label">Puestos máx.</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num">20</div>
+      <div class="stat-label">Rehalas máx.</div>
+    </div>
+  </div>
+</div>
+
+<div class="band-sep"></div>
+
+<!-- CONTACTO -->
+<section class="contacto-section" id="contacto">
+  <div class="contacto-inner">
+    <p class="sec-label reveal">Contacto directo</p>
+    <h2 class="sec-title reveal">Reserva tu <em>acción</em></h2>
+    <p class="contacto-desc reveal">
+      Contacta directamente con Fco. Javier Borrallo para consultar 
+      disponibilidad, reservar tu puesto o resolver cualquier duda sobre el programa.
+    </p>
+
+    <div class="contact-cards reveal">
+      <a href="https://wa.me/34659650008?text=Hola%20Javier%2C%20me%20interesa%20reservar%20una%20acci%C3%B3n" class="cc wa" target="_blank" rel="noopener">
+        <div class="cc-ico">💬</div>
+        <div class="cc-name">WhatsApp</div>
+        <div class="cc-val">Respuesta rápida</div>
+      </a>
+      <a href="mailto:info@scinegeticosfran.es" class="cc mail">
+        <div class="cc-ico">✉</div>
+        <div class="cc-name">Email</div>
+        <div class="cc-val">info@scinegeticosfran.es</div>
+      </a>
+      <a href="tel:+34659650008" class="cc tel">
+        <div class="cc-ico">☎</div>
+        <div class="cc-name">Llamada</div>
+        <div class="cc-val">659 650 008</div>
+      </a>
+    </div>
+
+    <div class="contacto-firma reveal">
+      <strong>Fco. Javier Borrallo Romero</strong>
+      <span>Servicios Cinegéticos Fran · Jerez de los Caballeros</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="footer-left">Servicios Cinegéticos Fran · Temporada 2026/2027</span>
+  <span class="footer-deseos">¡Os deseamos una buena temporada!</span>
+</footer>
+
+<script>
+// Nav scroll
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// Reveal
+const reveals = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  });
+}, { threshold: 0.1 });
+reveals.forEach(r => io.observe(r));
+
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const t = document.querySelector(a.getAttribute('href'));
+    if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
+  });
+});
+</script>
+</body>
+</html>
